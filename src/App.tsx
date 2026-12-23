@@ -1,6 +1,7 @@
 import React, { useEffect, useState } from 'react';
+import Conveyor from './components/Conveyor';
 import ProjectArt from './components/ProjectArt';
-import ReviewLoop from './components/ReviewLoop';
+import StepArt from './components/StepArt';
 import photo from './assets/images/harmish-patel.jpg';
 import experience from './data/experience.json';
 import projectData from './data/projects.json';
@@ -67,13 +68,16 @@ const App: React.FC = () => {
       </header>
 
       <main id="main">
-        <ReviewLoop>
-          <h1>I build machine learning systems, from first experiment to agents in production.</h1>
-          <p className="actions">
-            <a className="button" href={links.linkedin}>Message me on LinkedIn</a>
-            <a href="#projects">See my projects</a>
-          </p>
-        </ReviewLoop>
+        <section className="hero" aria-label="Introduction">
+          <div className="wrap">
+            <h1>I build machine learning systems, from first experiment to agents in production.</h1>
+            <p className="actions">
+              <a className="button" href={links.linkedin}>Message me on LinkedIn</a>
+              <a href="#projects">See my projects</a>
+            </p>
+          </div>
+          <Conveyor />
+        </section>
 
         <section id="about" className="wrap about">
           <img src={photo} width={600} height={800} alt="Harmish Patel standing in front of a window with a city view" />
@@ -91,6 +95,7 @@ const App: React.FC = () => {
           <ol className="flow">
             {skills.map((s) => (
               <li key={s.name}>
+                <StepArt name={s.name} />
                 <h3>{s.name}</h3>
                 <p>{s.text}</p>
                 <p className="stack">{s.tools.join(', ')}</p>
@@ -99,7 +104,8 @@ const App: React.FC = () => {
           </ol>
         </section>
 
-        <section id="projects" className="wrap block">
+        <section id="projects" className="projects-band">
+          <div className="wrap">
           <h2>Projects</h2>
           <div className="projects">
             {projects.map((p) => (
@@ -110,6 +116,7 @@ const App: React.FC = () => {
                 <p className="stack">{p.techStack.join(', ')}</p>
               </article>
             ))}
+          </div>
           </div>
         </section>
 
