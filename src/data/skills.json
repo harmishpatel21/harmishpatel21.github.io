@@ -1,6 +1,17 @@
 [
   {
-    "name": "Machine learning models",
+    "name": "Data",
+    "text": "I build the pipelines that feed models, from SQL databases to Spark jobs on AWS.",
+    "tools": [
+      "SQL",
+      "PostgreSQL",
+      "SQL Server",
+      "PySpark",
+      "AWS (S3, EMR)"
+    ]
+  },
+  {
+    "name": "Models",
     "text": "I train and compare models for vision, language and tabular data, and look closely at where they fail.",
     "tools": [
       "PyTorch",
@@ -13,7 +24,7 @@
     ]
   },
   {
-    "name": "LLMs and agents",
+    "name": "Agents",
     "text": "I build agents that use tools, search documents and check results, including fully offline ones.",
     "tools": [
       "MCP",
@@ -24,7 +35,7 @@
     ]
   },
   {
-    "name": "Production systems",
+    "name": "Production",
     "text": "I put models behind APIs and keep them running: deployment, queues, recovery and monitoring.",
     "tools": [
       "Python",
@@ -33,17 +44,6 @@
       "ONNX",
       "CI/CD",
       "CUDA and GPU servers"
-    ]
-  },
-  {
-    "name": "Data",
-    "text": "I build the pipelines that feed models, from SQL databases to Spark jobs on AWS.",
-    "tools": [
-      "SQL",
-      "PostgreSQL",
-      "SQL Server",
-      "PySpark",
-      "AWS (S3, EMR)"
     ]
   }
 ]

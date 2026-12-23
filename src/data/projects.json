@@ -7,7 +7,8 @@
       "DeepSeek-R1",
       "Ollama",
       "FastAPI"
-    ]
+    ],
+    "art": "chat"
   },
   {
     "name": "Restaurant booking assistant",
@@ -18,7 +19,8 @@
       "ElevenLabs",
       "Twilio",
       "Python"
-    ]
+    ],
+    "art": "booking"
   },
   {
     "name": "AI Voice Podcast",
@@ -30,7 +32,8 @@
       "ElevenLabs",
       "FastAPI",
       "Streamlit"
-    ]
+    ],
+    "art": "podcast"
   },
   {
     "name": "ScriptScribe",
@@ -39,7 +42,8 @@
       "PyTorch",
       "OCR",
       "Transformers"
-    ]
+    ],
+    "art": "script"
   },
   {
     "name": "SnakeRL",
@@ -48,6 +52,7 @@
     "techStack": [
       "PyTorch",
       "Reinforcement learning"
-    ]
+    ],
+    "art": "snake"
   }
 ]

@@ -1,4 +1,5 @@
 import React, { useEffect, useState } from 'react';
+import ProjectArt from './components/ProjectArt';
 import ReviewLoop from './components/ReviewLoop';
 import photo from './assets/images/harmish-patel.jpg';
 import experience from './data/experience.json';
@@ -8,10 +9,9 @@ import education from './data/education.json';
 import samplePosts from './data/blogs.json';
 import { fetchMediumFeed, type BlogPost } from './utils/medium';
 
-type Project = { name: string; description: string; url?: string; techStack: string[] };
+type Project = { name: string; description: string; url?: string; art: string; techStack: string[] };
 type Job = {
   company: string;
-  note?: string;
   place: string;
   roles: { title: string; dates: string; bullets: string[] }[];
 };
@@ -51,7 +51,8 @@ const App: React.FC = () => {
 
   return (
     <>
-      <header className="site-header wrap">
+      <header className="site-header">
+        <div className="wrap">
         <a className="site-name" href="#main">Harmish Patel</a>
         <nav aria-label="Primary">
           <a href="#projects">Projects</a>
@@ -62,101 +63,101 @@ const App: React.FC = () => {
         <button type="button" className="theme-toggle" onClick={toggleTheme}>
           {theme === 'dark' ? 'Light' : 'Dark'} mode
         </button>
+        </div>
       </header>
 
       <main id="main">
-        <section className="hero wrap">
-          <div className="hero-text">
-            <h1>I build machine learning systems, from first experiment to agents in production.</h1>
-            <p className="lede">
-              I’m a Senior Machine Learning Scientist in Toronto with 5+ years of experience. I train models, find out
-              where they break, and pair them with LLM agents that take on real work.
-            </p>
-            <p className="actions">
-              <a className="button" href={links.linkedin}>Message me on LinkedIn</a>
-              <a href={links.github}>See my GitHub</a>
+        <ReviewLoop>
+          <h1>I build machine learning systems, from first experiment to agents in production.</h1>
+          <p className="actions">
+            <a className="button" href={links.linkedin}>Message me on LinkedIn</a>
+            <a href="#projects">See my projects</a>
+          </p>
+        </ReviewLoop>
+
+        <section id="about" className="wrap about">
+          <img src={photo} width={600} height={800} alt="Harmish Patel standing in front of a window with a city view" />
+          <div>
+            <h2>I’m Harmish, a Senior Machine Learning Scientist in Toronto.</h2>
+            <p>
+              Over 5+ years I’ve worked across computer vision, language and tabular data. I train models, find out where
+              they break, and pair them with LLM agents that take on real work.
             </p>
           </div>
-          <img src={photo} width={600} height={800} alt="Harmish Patel standing in front of a window with a city view" />
         </section>
 
-        <div className="wrap">
-          <ReviewLoop />
-        </div>
-
         <section id="skills" className="wrap block">
-          <h2>What I do</h2>
-          <div className="skills">
+          <h2>How I work, end to end</h2>
+          <ol className="flow">
             {skills.map((s) => (
-              <article key={s.name}>
+              <li key={s.name}>
                 <h3>{s.name}</h3>
                 <p>{s.text}</p>
                 <p className="stack">{s.tools.join(', ')}</p>
+              </li>
+            ))}
+          </ol>
+        </section>
+
+        <section id="projects" className="wrap block">
+          <h2>Projects</h2>
+          <div className="projects">
+            {projects.map((p) => (
+              <article className={p.url ? 'project project-link' : 'project'} key={p.name}>
+                <ProjectArt name={p.art} />
+                <h3>{p.url ? <a href={p.url}>{p.name}</a> : p.name}</h3>
+                <p>{p.description}</p>
+                <p className="stack">{p.techStack.join(', ')}</p>
               </article>
             ))}
           </div>
         </section>
 
-        <section id="projects" className="wrap block">
-          <h2>Projects</h2>
-          {projects.map((p) => (
-            <article className="project" key={p.name}>
-              <h3>{p.url ? <a href={p.url}>{p.name}</a> : p.name}</h3>
-              <div>
-                <p>{p.description}</p>
-                <p className="stack">{p.techStack.join(', ')}</p>
-              </div>
-            </article>
-          ))}
-        </section>
-
-        <section id="experience" className="wrap block">
-          <h2>Experience</h2>
-          {jobs.map((job) => (
-            <article className="job" key={job.company}>
-              <header>
-                <h3>{job.company}</h3>
-                <p>{job.place}</p>
-                {job.note && <p>{job.note}</p>}
-              </header>
-              <div>
-                {job.roles.map((role) => (
-                  <section className="role" key={role.title}>
-                    <h4>{role.title}</h4>
+        <section id="experience" className="band">
+          <div className="wrap">
+            <h2>Experience</h2>
+            <div className="roles">
+              {jobs.flatMap((job) =>
+                job.roles.map((role) => (
+                  <article key={job.company + role.title}>
                     <p className="dates">{role.dates}</p>
+                    <h3>{role.title}</h3>
+                    <p className="company">{job.company}, {job.place}</p>
                     <ul>
                       {role.bullets.map((b) => <li key={b}>{b}</li>)}
                     </ul>
-                  </section>
-                ))}
-              </div>
-            </article>
-          ))}
+                  </article>
+                ))
+              )}
+            </div>
+          </div>
         </section>
 
-        <section id="writing" className="wrap block">
-          <h2>Writing</h2>
-          <ul className="posts">
-            {posts.map((post) => (
-              <li key={post.link}>
-                <a href={post.link}>{post.title}</a>
-                <p>{post.excerpt}</p>
-              </li>
-            ))}
-          </ul>
-        </section>
+        <div className="wrap split">
+          <section id="writing">
+            <h2>Writing</h2>
+            <ul className="posts">
+              {posts.map((post) => (
+                <li key={post.link}>
+                  <a href={post.link}>{post.title}</a>
+                  <p>{post.excerpt}</p>
+                </li>
+              ))}
+            </ul>
+          </section>
 
-        <section id="education" className="wrap block">
-          <h2>Education</h2>
-          <dl className="rows">
-            {education.map((e) => (
-              <div key={e.school}>
-                <dt>{e.school}</dt>
-                <dd>{e.degree}<br />{e.dates}</dd>
-              </div>
-            ))}
-          </dl>
-        </section>
+          <section id="education">
+            <h2>Education</h2>
+            <dl className="schools">
+              {education.map((e) => (
+                <div key={e.school}>
+                  <dt>{e.school}</dt>
+                  <dd>{e.degree}<br />{e.dates}</dd>
+                </div>
+              ))}
+            </dl>
+          </section>
+        </div>
       </main>
 
       <footer id="contact" className="site-footer">
