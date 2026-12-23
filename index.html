@@ -9,14 +9,15 @@
     <meta property="og:url" content="https://harmishpatel21.github.io/" />
     <meta property="og:title" content="Harmish Patel, Senior Machine Learning Scientist" />
     <meta property="og:description" content="Machine learning models and LLM agents, from first experiment to production." />
+    <meta name="theme-color" content="#ffc62e" />
     <link rel="canonical" href="https://harmishpatel21.github.io/" />
     <link rel="icon" type="image/png" href="/Logo.png" />
     <script>
       (function () {
+        // The yellow (light) theme is the default for everyone; dark is opt-in.
         var t = null;
-        try { t = localStorage.getItem('theme-choice'); } catch (e) {}
-        if (!t) t = matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light';
-        document.documentElement.dataset.theme = t;
+        try { t = localStorage.getItem('site-theme'); } catch (e) {}
+        document.documentElement.dataset.theme = t === 'dark' ? 'dark' : 'light';
       })();
     </script>
   </head>

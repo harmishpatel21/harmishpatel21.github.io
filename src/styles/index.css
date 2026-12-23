@@ -174,10 +174,23 @@ a:hover { text-decoration-thickness: 2px; }
   .project, .project:nth-child(-n + 2) { grid-column: 1 / -1; }
   .art, .project:nth-child(-n + 2) .art { height: 13rem; }
 }
+@media (max-width: 40rem) {
+  .hero > .wrap { padding-top: 1.25rem; }
+  .hero h1 { font-size: clamp(2rem, 9.6vw, 3rem); }
+  .hero .actions { margin-top: 1.5rem; }
+  .conveyor { margin-top: 1rem; }
+  .conveyor svg { height: auto; }
+  .track { stroke-width: 3; }
+  .block-model text, .block-agent text { font-size: 27px; }
+  .conveyor figcaption { padding-top: 1rem; }
+}
 @media (max-width: 36rem) {
   .flow { grid-template-columns: minmax(0, 1fr); }
   .flow li { padding-right: 0; }
   .step-art { height: 12rem; margin-right: 0; }
+}
+@media (max-width: 22.5rem) {
+  .site-header nav { gap: 0.5rem; font-size: 0.9375rem; }
 }
 @media (prefers-reduced-motion: reduce) {
   html { scroll-behavior: auto; }

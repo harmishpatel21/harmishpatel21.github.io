@@ -44,7 +44,7 @@ const App: React.FC = () => {
     document.documentElement.dataset.theme = next;
     setTheme(next);
     try {
-      localStorage.setItem('theme-choice', next);
+      localStorage.setItem('site-theme', next);
     } catch {
       /* private browsing: the choice lasts for this visit */
     }
