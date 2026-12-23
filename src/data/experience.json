@@ -1,27 +1,23 @@
 [
   {
     "company": "NDT Global",
-    "note": "Formerly Entegra Solutions, acquired August 2025",
+    "note": "Formerly Entegra Solutions",
     "place": "Toronto, ON",
     "roles": [
       {
         "title": "Senior AI Data Scientist",
         "dates": "Jan 2024 – Present",
         "bullets": [
-          "Lead R&D for a deep learning detector (PyTorch, Detectron2, Faster R-CNN) that finds metal-loss defects in magnetic flux leakage inspection data and reduces manual analyst work.",
-          "Built the training and experimentation framework behind 5+ model generations, including comparisons of Faster R-CNN and DETR.",
-          "Designed the post-processing that cuts false positives: overlap removal, box merging and fusion with a rule-based scanner.",
-          "Built LLM agents with MCP and tool calling that review detections after each run, and an offline RAG chatbot over 200+ safety manuals.",
-          "Own the production ML system (FastAPI, Docker, GPU servers), from job queueing to failure recovery and health monitoring.",
-          "Technical and scrum lead for the AI team: set model direction, review model and pipeline code, and mentor a new ML scientist."
+          "Lead the AI team’s work on computer vision models, from research to production.",
+          "Built LLM agents that review model output, and an offline RAG chatbot over 200+ manuals."
         ]
       },
       {
         "title": "Data Scientist",
         "dates": "Aug 2021 – Dec 2023",
         "bullets": [
-          "Developed an ensemble model (XGBoost and neural networks) for metal-loss sizing that improved corrosion depth accuracy by 30% over the previous method.",
-          "Trained Level-3 data analysts on corrosion identification and depth estimation, cutting manual review by 25%."
+          "Developed an ensemble model (XGBoost and neural networks) that improved measurement accuracy by 30%.",
+          "Trained analysts, cutting manual review by 25%."
         ]
       }
     ]
@@ -34,8 +30,8 @@
         "title": "Data Scientist",
         "dates": "Dec 2018 – Jun 2019",
         "bullets": [
-          "Designed an AWS data pipeline (S3, EMR, DynamoDB) for knowledge graphs, serving 10,000+ users in real time.",
-          "Built an NLP keyword extraction system (Python, NLTK) that pulled 20,000+ concepts per textbook, improving retrieval precision by 45%."
+          "Designed an AWS data pipeline for knowledge graphs, serving 10,000+ users in real time.",
+          "Built an NLP system that pulled 20,000+ concepts per textbook, improving retrieval precision by 45%."
         ]
       }
     ]

@@ -1,5 +1,5 @@
 import React, { useEffect, useState } from 'react';
-import PipeScan from './components/PipeScan';
+import ReviewLoop from './components/ReviewLoop';
 import photo from './assets/images/harmish-patel.jpg';
 import experience from './data/experience.json';
 import projectData from './data/projects.json';
@@ -54,8 +54,8 @@ const App: React.FC = () => {
       <header className="site-header wrap">
         <a className="site-name" href="#main">Harmish Patel</a>
         <nav aria-label="Primary">
-          <a href="#experience">Experience</a>
           <a href="#projects">Projects</a>
+          <a href="#experience">Experience</a>
           <a href="#writing">Writing</a>
           <a href="#contact">Contact</a>
         </nav>
@@ -67,10 +67,10 @@ const App: React.FC = () => {
       <main id="main">
         <section className="hero wrap">
           <div className="hero-text">
-            <h1>I build models that find metal loss in pipelines, and agents that check their work.</h1>
+            <h1>I build machine learning systems, from first experiment to agents in production.</h1>
             <p className="lede">
-              I’m a Senior Machine Learning Scientist in Toronto. For 5+ years I’ve turned deep learning research into
-              production systems, with a focus on rigorous evaluation and finding out why a model fails.
+              I’m a Senior Machine Learning Scientist in Toronto with 5+ years of experience. I train models, find out
+              where they break, and pair them with LLM agents that take on real work.
             </p>
             <p className="actions">
               <a className="button" href={links.linkedin}>Message me on LinkedIn</a>
@@ -81,8 +81,34 @@ const App: React.FC = () => {
         </section>
 
         <div className="wrap">
-          <PipeScan />
+          <ReviewLoop />
         </div>
+
+        <section id="skills" className="wrap block">
+          <h2>What I do</h2>
+          <div className="skills">
+            {skills.map((s) => (
+              <article key={s.name}>
+                <h3>{s.name}</h3>
+                <p>{s.text}</p>
+                <p className="stack">{s.tools.join(', ')}</p>
+              </article>
+            ))}
+          </div>
+        </section>
+
+        <section id="projects" className="wrap block">
+          <h2>Projects</h2>
+          {projects.map((p) => (
+            <article className="project" key={p.name}>
+              <h3>{p.url ? <a href={p.url}>{p.name}</a> : p.name}</h3>
+              <div>
+                <p>{p.description}</p>
+                <p className="stack">{p.techStack.join(', ')}</p>
+              </div>
+            </article>
+          ))}
+        </section>
 
         <section id="experience" className="wrap block">
           <h2>Experience</h2>
@@ -106,32 +132,6 @@ const App: React.FC = () => {
               </div>
             </article>
           ))}
-        </section>
-
-        <section id="projects" className="wrap block">
-          <h2>Projects</h2>
-          <div className="projects">
-            {projects.map((p) => (
-              <article key={p.name}>
-                <h3>{p.name}</h3>
-                <p>{p.description}</p>
-                <p className="stack">{p.techStack.join(', ')}</p>
-                {p.url && <a href={p.url}>View the code</a>}
-              </article>
-            ))}
-          </div>
-        </section>
-
-        <section id="skills" className="wrap block">
-          <h2>Skills</h2>
-          <dl className="rows">
-            {Object.entries(skills).map(([group, items]) => (
-              <div key={group}>
-                <dt>{group}</dt>
-                <dd>{items.join(', ')}</dd>
-              </div>
-            ))}
-          </dl>
         </section>
 
         <section id="writing" className="wrap block">
@@ -161,7 +161,7 @@ const App: React.FC = () => {
 
       <footer id="contact" className="site-footer">
         <div className="wrap">
-          <h2>Working on detection, evaluation or LLM agents? I’d like to hear about it.</h2>
+          <h2>Building something with models or agents? I’d like to hear about it.</h2>
           <p className="actions">
             <a className="button" href={links.linkedin}>Message me on LinkedIn</a>
             <a href={links.github}>GitHub</a>

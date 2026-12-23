@@ -13,7 +13,7 @@ npm run dev
 
 - Experience, projects, skills, education and posts: `src/data/*.json`
 - Intro, links and page structure: `src/App.tsx`
-- The simulated pipe scan: `src/components/PipeScan.tsx`
+- The model and agent demo: `src/components/ReviewLoop.tsx`
 - Colours and layout: `src/styles/index.css`
 
 Posts come from Medium when `VITE_MEDIUM_USERNAME` (and, if needed, `VITE_MEDIUM_PROXY`) is set, and from `src/data/blogs.json` otherwise.

@@ -1,36 +1,49 @@
-{
-  "Deep Learning and CV": [
-    "PyTorch",
-    "Detectron2",
-    "Faster R-CNN",
-    "DETR",
-    "MMDetection",
-    "ONNX",
-    "Object detection",
-    "Model evaluation"
-  ],
-  "LLMs and Agents": [
-    "LLM agents",
-    "MCP",
-    "RAG",
-    "LangChain",
-    "Hugging Face Transformers",
-    "Ollama",
-    "Fine-tuning"
-  ],
-  "ML Systems": [
-    "Python",
-    "FastAPI",
-    "Docker",
-    "Git",
-    "CI/CD",
-    "CUDA and GPU servers"
-  ],
-  "Data": [
-    "SQL",
-    "PostgreSQL",
-    "SQL Server",
-    "PySpark",
-    "AWS (S3, EMR)"
-  ]
-}
+[
+  {
+    "name": "Machine learning models",
+    "text": "I train and compare models for vision, language and tabular data, and look closely at where they fail.",
+    "tools": [
+      "PyTorch",
+      "Detectron2",
+      "Faster R-CNN",
+      "DETR",
+      "MMDetection",
+      "XGBoost",
+      "Hugging Face Transformers"
+    ]
+  },
+  {
+    "name": "LLMs and agents",
+    "text": "I build agents that use tools, search documents and check results, including fully offline ones.",
+    "tools": [
+      "MCP",
+      "RAG",
+      "LangChain",
+      "Ollama",
+      "Fine-tuning"
+    ]
+  },
+  {
+    "name": "Production systems",
+    "text": "I put models behind APIs and keep them running: deployment, queues, recovery and monitoring.",
+    "tools": [
+      "Python",
+      "FastAPI",
+      "Docker",
+      "ONNX",
+      "CI/CD",
+      "CUDA and GPU servers"
+    ]
+  },
+  {
+    "name": "Data",
+    "text": "I build the pipelines that feed models, from SQL databases to Spark jobs on AWS.",
+    "tools": [
+      "SQL",
+      "PostgreSQL",
+      "SQL Server",
+      "PySpark",
+      "AWS (S3, EMR)"
+    ]
+  }
+]

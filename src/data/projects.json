@@ -1,7 +1,7 @@
 [
   {
-    "name": "Local-AI: Offline LLM Chatbot",
-    "description": "Freelance project. Deployed DeepSeek-R1 (8B) with Ollama and FastAPI as a Discord bot for 500+ users, with no API costs.",
+    "name": "Local-AI",
+    "description": "An offline LLM chatbot. I deployed DeepSeek-R1 (8B) as a Discord bot for 500+ users, with no API costs.",
     "url": "https://github.com/harmishpatel21/Local-AI",
     "techStack": [
       "DeepSeek-R1",
@@ -10,12 +10,44 @@
     ]
   },
   {
-    "name": "ScriptScribe: OCR and Abstractive Summarization",
-    "description": "Built a handwritten-text OCR pipeline (86% accuracy) with abstractive summarization in PyTorch, cutting transcription time by 50%.",
+    "name": "Restaurant booking assistant",
+    "description": "Takes table bookings on the web, by voice or over the phone, suggests free slots and sends SMS confirmations.",
+    "url": "https://github.com/harmishpatel21/Restaurant-booking-AI-automation",
+    "techStack": [
+      "OpenAI",
+      "ElevenLabs",
+      "Twilio",
+      "Python"
+    ]
+  },
+  {
+    "name": "AI Voice Podcast",
+    "description": "Turns YouTube transcripts and a topic into a scripted two-person episode. A local LLM writes it and text-to-speech narrates it.",
+    "url": "https://github.com/harmishpatel21/AI-VOICE-PODCAST",
+    "techStack": [
+      "Mistral",
+      "Ollama",
+      "ElevenLabs",
+      "FastAPI",
+      "Streamlit"
+    ]
+  },
+  {
+    "name": "ScriptScribe",
+    "description": "Reads handwritten notes with 86% accuracy and summarizes them, cutting transcription time by 50%.",
     "techStack": [
       "PyTorch",
       "OCR",
-      "Summarization"
+      "Transformers"
+    ]
+  },
+  {
+    "name": "SnakeRL",
+    "description": "A deep Q-learning agent that teaches itself to play Snake.",
+    "url": "https://github.com/harmishpatel21/SnakeRL",
+    "techStack": [
+      "PyTorch",
+      "Reinforcement learning"
     ]
   }
 ]
