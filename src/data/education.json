@@ -2,15 +2,11 @@
   {
     "school": "University of Windsor",
     "degree": "Master of Applied Computing (AI Specialization)",
-    "dates": "December 2020",
-    "bullets": []
+    "dates": "December 2020"
   },
   {
     "school": "Ganpat University",
-    "degree": "Bachelor of Technology (Computer Science, Big Data & Analytics - IBM)",
-    "dates": "May 2019",
-    "bullets": []
+    "degree": "Bachelor of Technology (Computer Science, Big Data and Analytics, IBM)",
+    "dates": "May 2019"
   }
 ]
-
-

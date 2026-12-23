@@ -35,18 +35,9 @@ jobs:
         env:
           # For user/organization pages (username.github.io) base should be '/'
           VITE_BASE: /
-          # Non-sensitive config values. Anything with VITE_ is baked into the client bundle.
-          VITE_GITHUB_TOKEN: ${{ secrets.VITE_GITHUB_TOKEN }}
-          VITE_GITHUB_USERNAME: ${{ secrets.VITE_GITHUB_USERNAME }}
-          VITE_LINKEDIN_USERNAME: ${{ secrets.VITE_LINKEDIN_USERNAME }}
+          # Anything named VITE_ is public in the built site. Never put a token here.
           VITE_MEDIUM_USERNAME: ${{ secrets.VITE_MEDIUM_USERNAME }}
           VITE_MEDIUM_PROXY: ${{ secrets.VITE_MEDIUM_PROXY }}
-          VITE_LINKEDIN_CLIENT_ID: ${{ secrets.VITE_LINKEDIN_CLIENT_ID }}
-          VITE_LINKEDIN_REDIRECT_URI: ${{ secrets.VITE_LINKEDIN_REDIRECT_URI }}
-          VITE_LINKEDIN_SCOPES: ${{ secrets.VITE_LINKEDIN_SCOPES }}
-          VITE_LINKEDIN_TOKEN_PROXY: ${{ secrets.VITE_LINKEDIN_TOKEN_PROXY }}
-          # WARNING: Adding tokens here exposes them publicly in the static JS bundle.
-          # VITE_GITHUB_TOKEN: ${{ secrets.VITE_GITHUB_TOKEN }}
 
       - name: Upload artifact
         uses: actions/upload-pages-artifact@v3

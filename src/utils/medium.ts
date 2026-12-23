@@ -1,4 +1,4 @@
-import type { BlogPost } from '../components/Blogs';
+export type BlogPost = { title: string; link: string; excerpt: string };
 
 function sanitizeUsername(raw?: string): string | null {
   if (!raw) return null;
@@ -24,7 +24,6 @@ export async function fetchMediumFeed(): Promise<BlogPost[]> {
     return items.slice(0, 10).map((item) => ({
       title: item.querySelector('title')?.textContent || 'Untitled',
       link: item.querySelector('link')?.textContent || '#',
-      pubDate: item.querySelector('pubDate')?.textContent || new Date().toISOString(),
       excerpt: (item.querySelector('description')?.textContent || '').replace(/<[^>]*>/g, '').slice(0, 200)
     }));
   } catch {
@@ -40,7 +39,6 @@ export async function fetchMediumFeed(): Promise<BlogPost[]> {
         return items.slice(0, 10).map((item) => ({
           title: item.querySelector('title')?.textContent || 'Untitled',
           link: item.querySelector('link')?.textContent || '#',
-          pubDate: item.querySelector('pubDate')?.textContent || new Date().toISOString(),
           excerpt: (item.querySelector('description')?.textContent || '').replace(/<[^>]*>/g, '').slice(0, 200)
         }));
       } catch {

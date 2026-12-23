@@ -1,10 +1,36 @@
 {
-  "Programming Languages": ["Python (Advanced)", "Go", "Scala"],
-  "AI/ML": ["PyTorch (Model Training)", "TensorFlow", "HuggingFace (NLP, Transformers)", "LLMs (Fine-tuning, RAG)", "LangChain"],
-  "MLOps": ["Docker", "FastAPI", "Git", "CI/CD", "AWS SageMaker (Model Deployment)", "Ollama"],
-  "Big Data": ["Apache Spark (PySpark)", "Kafka (Streaming)", "AWS (S3, EMR, Lambda, EC2, DynamoDB)"] ,
-  "Databases": ["SQL", "PostgreSQL (Query Optimization)", "MongoDB", "Neo4j (Graph DB)"] ,
-  "Visualization": ["Power BI", "Matplotlib", "Seaborn"]
+  "Deep Learning and CV": [
+    "PyTorch",
+    "Detectron2",
+    "Faster R-CNN",
+    "DETR",
+    "MMDetection",
+    "ONNX",
+    "Object detection",
+    "Model evaluation"
+  ],
+  "LLMs and Agents": [
+    "LLM agents",
+    "MCP",
+    "RAG",
+    "LangChain",
+    "Hugging Face Transformers",
+    "Ollama",
+    "Fine-tuning"
+  ],
+  "ML Systems": [
+    "Python",
+    "FastAPI",
+    "Docker",
+    "Git",
+    "CI/CD",
+    "CUDA and GPU servers"
+  ],
+  "Data": [
+    "SQL",
+    "PostgreSQL",
+    "SQL Server",
+    "PySpark",
+    "AWS (S3, EMR)"
+  ]
 }
-
-

@@ -1,28 +1,21 @@
 [
   {
-    "name": "Minimal Portfolio",
-    "description": "A minimalistic, accessible personal portfolio built with React + Vite.",
-    "url": "https://github.com/username/minimal-portfolio",
-    "techStack": ["React", "TypeScript", "Vite"]
+    "name": "Local-AI: Offline LLM Chatbot",
+    "description": "Freelance project. Deployed DeepSeek-R1 (8B) with Ollama and FastAPI as a Discord bot for 500+ users, with no API costs.",
+    "url": "https://github.com/harmishpatel21/Local-AI",
+    "techStack": [
+      "DeepSeek-R1",
+      "Ollama",
+      "FastAPI"
+    ]
   },
   {
-    "name": "API Toolkit",
-    "description": "Lightweight utilities for REST/GraphQL requests with caching.",
-    "url": "https://github.com/username/api-toolkit",
-    "techStack": ["TypeScript", "GraphQL"]
-  },
-  {
-    "name": "CSS System",
-    "description": "Token-based CSS variables and responsive utilities.",
-    "url": "https://github.com/username/css-system",
-    "techStack": ["CSS", "Design System"]
-  },
-  {
-    "name": "Blog Starter",
-    "description": "Static blog starter featuring Markdown and RSS.",
-    "url": "https://github.com/username/blog-starter",
-    "techStack": ["Node", "RSS"]
+    "name": "ScriptScribe: OCR and Abstractive Summarization",
+    "description": "Built a handwritten-text OCR pipeline (86% accuracy) with abstractive summarization in PyTorch, cutting transcription time by 50%.",
+    "techStack": [
+      "PyTorch",
+      "OCR",
+      "Summarization"
+    ]
   }
 ]
-
-
